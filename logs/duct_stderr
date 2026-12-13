@@ -1,0 +1,49 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:59:58,129 [    INFO] Validating 16 files
+2026-12-13 04:00:00,076 [    INFO] [1/16] sub-Animal#3/sub-Animal#3_ses-20240728T122055_image+ophys/54ce52f0-09c3-40d2-8cd0-d1a150931e5a_external_file_0.mp4: OK
+2026-12-13 04:00:06,935 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:07,237 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:07,801 [    INFO] [2/16] sub-Animal#3/sub-Animal#3_ses-20240728T122055_image+ophys.nwb: 5 issues
+2026-12-13 04:00:07,873 [    INFO] [3/16] sub-Animal#8/sub-Animal#8_ses-20230427T115304_image+ophys/90e8f080-a922-4ec9-bbb4-432ac7d44867_external_file_0.avi: OK
+2026-12-13 04:00:07,966 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:08,114 [    INFO] [4/16] sub-Animal#8/sub-Animal#8_ses-20230427T115304_image+ophys.nwb: 5 issues
+2026-12-13 04:00:08,119 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:08,242 [    INFO] [5/16] sub-Animal#6/sub-Animal#6_ses-20230418T164432_image+ophys/98ae9c7e-9b22-4b03-bdaf-2f2937829a71_external_file_0.avi: OK
+2026-12-13 04:00:08,348 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:08,685 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:08,693 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:08,831 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:00:08,891 [    INFO] [6/16] sub-Animal#6/sub-Animal#6_ses-20230418T164432_image+ophys.nwb: 5 issues
+2026-12-13 04:00:08,938 [    INFO] [7/16] sub-Animal#1/sub-Animal#1_ses-20230420T101732_image+ophys.nwb: 5 issues
+2026-12-13 04:00:08,963 [    INFO] [8/16] sub-Animal#1/sub-Animal#1_ses-20230420T101732_image+ophys/fc1df868-f43b-4f7a-9296-f6c10cd5dbc4_external_file_0.avi: OK
+2026-12-13 04:00:09,031 [    INFO] [9/16] sub-Animal#2/sub-Animal#2_ses-20230418T122847_image+ophys/c08eabdc-0eb4-4f28-9ee4-00906d094431_external_file_0.avi: OK
+2026-12-13 04:00:09,130 [    INFO] [10/16] sub-Animal#2/sub-Animal#2_ses-20230418T122847_image+ophys.nwb: 5 issues
+2026-12-13 04:00:09,193 [    INFO] [11/16] sub-Animal#5/sub-Animal#5_ses-20240728T144402_image+ophys/24635968-c4e5-4336-9833-0e569ac22bdb_external_file_0.mp4: OK
+2026-12-13 04:00:09,519 [    INFO] [12/16] sub-Animal#4/sub-Animal#4_ses-20240728T132947_image+ophys.nwb: 5 issues
+2026-12-13 04:00:09,540 [    INFO] [13/16] sub-Animal#7/sub-Animal#7_ses-20230425T102618_image+ophys.nwb: 5 issues
+2026-12-13 04:00:09,555 [    INFO] [14/16] sub-Animal#5/sub-Animal#5_ses-20240728T144402_image+ophys.nwb: 5 issues
+2026-12-13 04:00:09,617 [    INFO] [15/16] sub-Animal#4/sub-Animal#4_ses-20240728T132947_image+ophys/8ed5b1da-a52b-4343-806d-730d184b7d40_external_file_0.mp4: OK
+2026-12-13 04:00:09,680 [    INFO] [16/16] sub-Animal#7/sub-Animal#7_ses-20230425T102618_image+ophys/ae22b148-91db-495b-aeba-4b96072c8d13_external_file_0.avi: OK
+2026-12-13 04:00:10,969 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 56
+By severity:
+  ERROR: 8
+  WARNING: 32
+  INFO: 16
+By validator:
+  nwbinspector: 40
+  dandi: 16
+By standard:
+  N/A: 40
+  DANDI-LAYOUT: 16
+2026-12-13 04:00:10,970 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.59.56Z-3913.log
+2026-12-13 04:00:11,763 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.00.11Z-7877.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
